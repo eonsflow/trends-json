@@ -1,89 +1,89 @@
 {
-  "generated_at": "2026-12-19 00:44:52",
+  "generated_at": "2026-12-19 23:56:15",
   "trends": [
     {
       "keyword": "환율",
-      "volume": 19863,
+      "volume": 35734,
       "difficulty": "중",
-      "related": "청년, 지원금",
-      "channel": "엔터"
+      "related": "아이폰, 출시일",
+      "channel": "실생활"
     },
     {
       "keyword": "손흥민",
-      "volume": 48296,
-      "difficulty": "하",
-      "related": "넷플릭스, 구독",
-      "channel": "이슈"
-    },
-    {
-      "keyword": "디아블로 출시",
-      "volume": 16865,
-      "difficulty": "하",
-      "related": "아이폰, 출시일",
+      "volume": 33641,
+      "difficulty": "중",
+      "related": "EPL, 득점왕",
       "channel": "엔터"
     },
     {
-      "keyword": "전세사기",
-      "volume": 39257,
-      "difficulty": "하",
-      "related": "넷플릭스, 구독",
-      "channel": "정책"
+      "keyword": "디아블로 출시",
+      "volume": 40913,
+      "difficulty": "중",
+      "related": "아이폰, 출시일",
+      "channel": "이슈"
     },
     {
-      "keyword": "청년도약계좌",
-      "volume": 14691,
-      "difficulty": "하",
-      "related": "아이폰, 출시일",
+      "keyword": "전세사기",
+      "volume": 18986,
+      "difficulty": "중",
+      "related": "넷플릭스, 구독",
       "channel": "경제"
     },
     {
-      "keyword": "청년 취업지원금",
-      "volume": 50439,
-      "difficulty": "상",
-      "related": "재난, 기상청",
+      "keyword": "청년도약계좌",
+      "volume": 29177,
+      "difficulty": "중",
+      "related": "청년, 지원금",
       "channel": "정책"
     },
     {
-      "keyword": "테슬라 주가",
-      "volume": 45220,
+      "keyword": "청년 취업지원금",
+      "volume": 49338,
       "difficulty": "중",
-      "related": "넷플릭스, 구독",
+      "related": "재난, 기상청",
+      "channel": "스포츠"
+    },
+    {
+      "keyword": "테슬라 주가",
+      "volume": 43236,
+      "difficulty": "하",
+      "related": "아이폰, 출시일",
       "channel": "이슈"
     },
     {
       "keyword": "넷플릭스 해지",
-      "volume": 54673,
+      "volume": 14072,
       "difficulty": "하",
-      "related": "넷플릭스, 구독",
-      "channel": "정책"
+      "related": "청년, 지원금",
+      "channel": "엔터"
     },
     {
       "keyword": "카리나",
-      "volume": 42035,
-      "difficulty": "상",
-      "related": "EPL, 득점왕",
-      "channel": "엔터"
+      "volume": 18422,
+      "difficulty": "하",
+      "related": "넷플릭스, 구독",
+      "channel": "실생활"
     },
     {
       "keyword": "청약 일정",
-      "volume": 13893,
+      "volume": 41485,
       "difficulty": "상",
-      "related": "EPL, 득점왕",
-      "channel": "엔터"
+      "related": "아이폰, 출시일",
+      "channel": "정책"
     },
     {
       "keyword": "아이폰16",
-      "volume": 55925,
-      "difficulty": "하",
-      "related": "재난, 기상청",
+      "volume": 59686,
+      "difficulty": "중",
+      "related": "아이폰, 출시일",
       "channel": "경제"
     },
     {
       "keyword": "로또 당첨",
-      "volume": 58729,
-      "difficulty": "중",
+      "volume": 46537,
+      "difficulty": "하",
       "related": "재난, 기상청",
-      "channel": "엔터"
+      "channel": "스포츠"
     }
   ]
 }
