@@ -1,89 +1,89 @@
 {
-  "generated_at": "2026-12-22 02:46:29",
+  "generated_at": "2026-12-23 01:30:32",
   "trends": [
     {
       "keyword": "환율",
-      "volume": 54020,
-      "difficulty": "상",
+      "volume": 28238,
+      "difficulty": "중",
       "related": "청년, 지원금",
-      "channel": "이슈"
-    },
-    {
-      "keyword": "손흥민",
-      "volume": 43986,
-      "difficulty": "상",
-      "related": "재난, 기상청",
       "channel": "스포츠"
     },
     {
-      "keyword": "디아블로 출시",
-      "volume": 37281,
-      "difficulty": "중",
-      "related": "넷플릭스, 구독",
-      "channel": "경제"
-    },
-    {
-      "keyword": "전세사기",
-      "volume": 42638,
-      "difficulty": "상",
-      "related": "재난, 기상청",
-      "channel": "실생활"
-    },
-    {
-      "keyword": "청년도약계좌",
-      "volume": 40917,
+      "keyword": "손흥민",
+      "volume": 53134,
       "difficulty": "하",
-      "related": "넷플릭스, 구독",
+      "related": "청년, 지원금",
       "channel": "정책"
     },
     {
-      "keyword": "청년 취업지원금",
-      "volume": 30142,
+      "keyword": "디아블로 출시",
+      "volume": 16385,
       "difficulty": "하",
-      "related": "EPL, 득점왕",
-      "channel": "경제"
+      "related": "청년, 지원금",
+      "channel": "엔터"
     },
     {
-      "keyword": "테슬라 주가",
-      "volume": 17129,
-      "difficulty": "상",
+      "keyword": "전세사기",
+      "volume": 59474,
+      "difficulty": "하",
+      "related": "넷플릭스, 구독",
+      "channel": "스포츠"
+    },
+    {
+      "keyword": "청년도약계좌",
+      "volume": 54584,
+      "difficulty": "중",
       "related": "청년, 지원금",
       "channel": "실생활"
     },
     {
+      "keyword": "청년 취업지원금",
+      "volume": 47646,
+      "difficulty": "상",
+      "related": "EPL, 득점왕",
+      "channel": "정책"
+    },
+    {
+      "keyword": "테슬라 주가",
+      "volume": 39624,
+      "difficulty": "상",
+      "related": "넷플릭스, 구독",
+      "channel": "스포츠"
+    },
+    {
       "keyword": "넷플릭스 해지",
-      "volume": 46433,
+      "volume": 49477,
       "difficulty": "하",
-      "related": "EPL, 득점왕",
-      "channel": "경제"
-    },
-    {
-      "keyword": "카리나",
-      "volume": 35225,
-      "difficulty": "중",
-      "related": "EPL, 득점왕",
-      "channel": "경제"
-    },
-    {
-      "keyword": "청약 일정",
-      "volume": 34985,
-      "difficulty": "중",
       "related": "EPL, 득점왕",
       "channel": "이슈"
     },
     {
-      "keyword": "아이폰16",
-      "volume": 57045,
+      "keyword": "카리나",
+      "volume": 52744,
       "difficulty": "중",
       "related": "재난, 기상청",
-      "channel": "실생활"
+      "channel": "이슈"
+    },
+    {
+      "keyword": "청약 일정",
+      "volume": 33839,
+      "difficulty": "하",
+      "related": "아이폰, 출시일",
+      "channel": "엔터"
+    },
+    {
+      "keyword": "아이폰16",
+      "volume": 51481,
+      "difficulty": "하",
+      "related": "청년, 지원금",
+      "channel": "경제"
     },
     {
       "keyword": "로또 당첨",
-      "volume": 35617,
-      "difficulty": "중",
-      "related": "청년, 지원금",
-      "channel": "경제"
+      "volume": 26371,
+      "difficulty": "하",
+      "related": "아이폰, 출시일",
+      "channel": "정책"
     }
   ]
 }
